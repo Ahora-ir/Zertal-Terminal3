@@ -29,7 +29,7 @@
 
 It combines a red Matrix startup animation, a custom terminal identity, device information, battery and storage indicators, and a logo rendered with Chafa.
 
-![](assets/ScreenshotTermux.png)
+(assets/ScreenshotTermux.png)
 
 
 ## Features
