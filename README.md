@@ -1,82 +1,93 @@
-⚡ ZERTAL TERMINAL V3
+import pypandoc
 
-<p align="center">
-  <img src="assets/logo.png" width="220" alt="ZERTAL TERMINAL">
-</p><h1 align="center">ZERTAL TERMINAL</h1><p align="center">
-  <b>A Custom Terminal Environment for Termux</b>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/VERSION-3.2.0-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RELEASE-2026-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PLATFORM-ANDROID-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/TERMINAL-TERMUX-blue?style=for-the-badge" />
-</p><p align="center">
-  <img src="https://img.shields.io/badge/SHELL-FISH-white?style=flat-square" />
-  <img src="https://img.shields.io/badge/INSTALLER-BASH-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/MATRIX-RED-red?style=flat-square" />
-  <img src="https://img.shields.io/badge/STATUS-STABLE-success?style=flat-square" />
-</p>---
+content = r'''<div align="center">
 
-ABOUT
+# ⚡ ZERTAL TERMINAL V3
 
-ZERTAL TERMINAL V3 is a customized terminal environment designed for Termux on Android.
+<img src="assets/logo.png" width="220" alt="Zertal Terminal Logo">
 
-Built with Fish Shell and Bash, it transforms the standard terminal experience into a personalized environment featuring a red Matrix effect, system information, visual status indicators, and a custom command prompt.
+**A Custom Terminal Environment for Termux**
 
-Designed by AHURA under the ZERTAL identity.
+![Version](https://img.shields.io/badge/VERSION-3.2.0-red?style=for-the-badge)
+![Release](https://img.shields.io/badge/RELEASE-2026-red?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-red?style=for-the-badge)
+![Terminal](https://img.shields.io/badge/TERMINAL-TERMUX-red?style=for-the-badge)
+![Shell](https://img.shields.io/badge/SHELL-FISH-red?style=for-the-badge)
+![Matrix](https://img.shields.io/badge/MATRIX-RED-red?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-STABLE-success?style=for-the-badge)
 
-FEATURES
+**Minimal Setup · Red Matrix · Custom Fish Environment**
 
-- Red Matrix digital rain effect.
-- Custom ZERTAL ASCII-style terminal interface.
-- Integrated logo rendering.
-- Device manufacturer and model information.
-- Android version and kernel information.
-- CPU architecture detection.
-- Battery status indicator.
-- Storage usage indicator.
-- Custom Fish shell prompt.
-- Automatic startup configuration.
-- Lightweight installation process.
-
-SYSTEM REQUIREMENTS
-
-Component| Requirement
-Platform| Android
-Terminal| Termux
-Installer| Bash
-Shell| Fish
-Matrix| cmatrix
-Logo Renderer| chafa
-Utilities| coreutils, gawk
-Git| Repository download
-
-Library versions: Latest available packages from the configured Termux repositories.
-
-INSTALLATION
-
-01 — Update package lists and install dependencies
-
-pkg update
-pkg install git fish cmatrix chafa coreutils gawk
-
-02 — Download the repository
-
-git clone https://github.com/Ahora-ir/Zertal-Terminal3.git
-
-03 — Enter the project directory
-
-cd Zertal-Terminal3
-
-04 — Run the installer
-
-bash ZertalV3.sh
-
-After installation, restart Termux to launch the ZERTAL environment.
+</div>
 
 ---
 
-PROJECT STRUCTURE
+## ✦ ABOUT
 
+**ZERTAL TERMINAL V3** is a customized terminal environment designed for **Termux on Android**.
+
+It combines a Fish shell interface, a red Matrix effect, system information, battery and storage indicators, and a custom visual identity.
+
+Built to provide a clean, practical, and distinctive terminal experience.
+
+## ✦ FEATURES
+
+- 🔴 Red Matrix terminal effect
+- ⚡ Custom Fish shell environment
+- 🖼️ Custom logo rendered with Chafa
+- 🔋 Battery status indicator
+- 💾 Storage status indicator
+- 📱 Android device information
+- 🖥️ Custom terminal prompt
+- 🚀 Automatic startup configuration
+
+## ✦ REQUIREMENTS
+
+| Component | Requirement |
+|---|---|
+| Platform | Android |
+| Terminal | Termux |
+| Shell | Fish |
+| Installer | Bash |
+| Matrix Effect | CMatrix |
+| Image Renderer | Chafa |
+| Utilities | Coreutils, Gawk |
+| Git | Repository download |
+
+Package versions depend on the latest versions available in the Termux repositories.
+
+## ✦ INSTALLATION
+
+**1. Install required packages**
+
+```bash
+pkg update
+pkg install git fish cmatrix chafa coreutils gawk
+```
+
+**2. Download the project**
+
+```bash
+git clone https://github.com/Ahora-ir/Zertal-Terminal3.git
+```
+
+**3. Enter the project directory**
+
+```bash
+cd Zertal-Terminal3
+```
+
+**4. Run the installer**
+
+```bash
+bash ZertalV3.sh
+```
+
+Installation is complete.
+
+## ✦ PROJECT STRUCTURE
+
+```text
 Zertal-Terminal3/
 │
 ├── assets/
@@ -85,36 +96,42 @@ Zertal-Terminal3/
 ├── ZertalV3.sh
 ├── Zertalv3.fish
 └── README.md
+```
 
-VERSION INFORMATION
+## ✦ VERSION INFORMATION
 
-Property| Details
-Project| ZERTAL TERMINAL
-Version| 3.2.0
-Generation| Third Generation
-Release Year| 2026
-Platform| Termux / Android
-Installer| Bash
-Main Shell| Fish
-Matrix Theme| Red
-Status Bars| Battery / Storage
-Developer| AHURA
-Brand| ZERTAL
+| Property | Value |
+|---|---|
+| Project | ZERTAL TERMINAL |
+| Version | 3.2.0 |
+| Generation | V3 |
+| Release Year | 2026 |
+| Platform | Android |
+| Environment | Termux |
+| Main Shell | Fish |
+| Installer | Bash |
+| Matrix Theme | Red |
+| Status | Stable |
 
-NOTES
+## ✦ NOTES
 
-- The installer does not automatically download or install dependencies.
-- Required packages must be installed separately.
-- Existing tools and packages are not uninstalled by the installer.
-- The project is designed for Termux.
-- Telegram is not a project dependency.
+- Install the required packages before running the installer.
+- The installer does not install or download packages.
+- Startup configuration is handled by the installer.
+- Existing unrelated Termux files and configurations are preserved.
+- Telegram is not required to run this project.
 
 ---
 
-<p align="center">
-  <b>AHURA | ZERTAL</b>
-  <br>
-  <i>You see the name, not the story.</i>
-  <br><br>
-  <b>© 2026 ZERTAL TERMINAL</b>
-</p>
+<div align="center">
+
+**ZERTAL TERMINAL V3**
+
+`You see the terminal, not the story.`
+
+**© 2026 ZERTAL**
+
+</div>
+'''
+pypandoc.convert_text(content, 'md', format='md', outputfile='/mnt/data/README.md', extra_args=['--standalone'])
+print("Created /mnt/data/README.md")
