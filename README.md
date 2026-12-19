@@ -1,7 +1,4 @@
-import pypandoc
-from pathlib import Path
-
-readme = r'''<p align="center">
+<p align="center">
   <img src="assets/logo.png" width="220" alt="ZERTAL TERMINAL V3">
 </p>
 
