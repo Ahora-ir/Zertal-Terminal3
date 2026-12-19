@@ -29,7 +29,7 @@
 
 It combines a red Matrix startup animation, a custom terminal identity, device information, battery and storage indicators, and a logo rendered with Chafa.
 
-![ZERTAL TERMINAL V3](assets/ScreenshotTermux.png)
+![ZERTAL TERMINAL V3](assets/lpol132.png)
 
 ## Features
 
