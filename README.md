@@ -29,6 +29,11 @@
 
 It combines a red Matrix startup animation, a custom terminal identity, device information, battery and storage indicators, and a logo rendered with Chafa.
 
+<p align="center">
+  <img src="assets/ScreenshotTermux.jpg" width="220" alt="ZERTAL TERMINAL V3">
+</p>
+
+
 ## Features
 
 - Fish shell as the interactive shell.
