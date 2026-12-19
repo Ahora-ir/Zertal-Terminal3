@@ -49,6 +49,12 @@ It combines a red Matrix startup animation, a custom terminal identity, device i
 > [!IMPORTANT]
 > Run the following steps in order inside Termux. Install the required packages first. The installer copies the configuration files and configures automatic startup; it does not install packages.
 
+---
+
+```bash 
+termux-setup-storage
+```
+
 ### 01 · Install prerequisites
 
 ```bash
